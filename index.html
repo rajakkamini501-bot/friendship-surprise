@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>To The One who makes things better🌻</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+    text-align:center;
+    overflow-x:hidden;
+
+}
+
+
+body::before{
+
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+
+    background-image:radial-gradient(white 1px,transparent 1px);
+    background-size:40px 40px;
+    opacity:0.25;
+
+    animation:starsMove 10s linear infinite;
+    pointer-events:none;
+
+}
+
+
+@keyframes starsMove{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(40px);
+    }
+
+}
+
+
+.container{
+
+    padding:30px 20px;
+    position:relative;
+    z-index:1;
+
+}
+
+
+h1{
+
+    color:#ffd700;
+    font-size:32px;
+
+}
+
+
+h2{
+
+    color:#ffd700;
+
+}
+
+
+button{
+
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ffd700;
+    color:#222;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:20px;
+
+}
+
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+.gift{
+
+    font-size:100px;
+    cursor:pointer;
+    animation:bounce 2s infinite;
+    filter:drop-shadow(0 0 20px gold);
+
+}
+
+
+@keyframes bounce{
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+}
+
+
+.section{
+
+    display:none;
+    margin-top:30px;
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #ffd700;
+
+}
+
+
+.letter{
+
+    line-height:1.8;
+    font-size:17px;
+    text-align:left;
+
+}
+
+
+.closing{
+
+    font-size:25px;
+    margin-top:30px;
+
+}
+
+
+.emoji{
+
+    position:fixed;
+    top:-50px;
+    font-size:30px;
+    animation:fall 5s linear forwards;
+    pointer-events:none;
+
+}
+
+
+@keyframes fall{
+
+    from{
+
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+
+    }
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>A Little Surprise For You, Ranjeet 💛</h1>
+
+<div class="gift" onclick="openGift()">
+🎁
+</div>
+
+<p>
+Click the gift ✨
+</p>
+
+
+<div id="letterSection" class="section">
+
+<h2>💌 A Letter For You</h2>
+
+<p class="letter">
+
+Ranjeet,<br><br>
+
+Happy Friendship Day!<br><br>
+
+Haa abhi bhi I don't believe in friendships but pta nhi kyun aisa lga sir ki yaha jitna ho sake utna selflessly efforts lagane chahiye.
+
+Kyuki aaj kal kisike pass time nhi hai dusro ko sahi galt batana, pr aapne sir mujhe humesha sahi kya ho sakta hai galat kya ho sakta hai bataya hai.
+
+Mere useless sawal ke bhi answers bina gusse kiye bohot baar samjhaya bhi hai.
+
+I use to think ki main yaha efforts nhi lagaungi toh meri friendship toot jayegi pr yaha aisa nhi hai.
+
+Thank you for being such a genuine, true friend of mine.
+
+And yes humesha I'm there for you.
+
+Mujhe nhi pta sir ki main aapki acchi dost hoon ya nhi pr aap mere sabse acche dost ho jaha mujhe khudko change nhi krna padta, jaise main hoon waise hi hoon.
+
+Baki best wishes from me for your future.
+
+Thank you for always being there for me!!<br><br>
+
+For me you will be always Chidka hamster 🐹 aur Sir toh bolna kabhi bhoolti hi nhi hoon.
+
+Haa yeh such hai ek hi dost banao pr aisa banao ki woh aapko delusion mein na rakhe, sahi time pe reality check bhi de.
+
+</p>
+
+<button onclick="showAppreciation()">
+Continue & Scroll up ✨
+</button>
+
+</div>
+
+
+
+<div id="appreciationSection" class="section">
+
+<h2>💫 Things I Appreciate About You</h2>
+
+<p>
+
+✨ Always being genuine<br><br>
+
+✨ Giving honest advice<br><br>
+
+✨ Helping me understand right and wrong<br><br>
+
+✨  Listening  patiently without judging
+</p>
+
+
+<button onclick="showFinal()">
+Continue ,click twice and scroll up✨
+</button>
+
+</div>
+<div id="finalSection" class="section">
+
+<h2>🌙 Final Message</h2>
+
+<p class="letter">
+
+And yes chidka hamster is a cute name,don't get offend😂<br>
+
+Stay the same, keep smiling and keep giving your honest reality checks 😊<br><br>
+
+Always remember, you have a friend who will always wish the best for you 💛
+
+</p>
+
+
+<p class="closing">
+😊🐹✨🌟😊🐹✨🌟
+<br><br>
+Always stay the same, Chidka Hamster 🐹
+<br>
+Keep smiling ✨
+<br><br>
+😊🐹✨🌟😊🐹✨🌟
+</p>
+
+
+<button onclick="restartPage()">
+Restart ✨
+</button>
+
+</div>
+
+
+</div>
+
+
+<script>
+
+
+function openGift(){
+
+    document.getElementById("letterSection").style.display="block";
+
+}
+
+
+
+function showAppreciation(){
+
+    document.getElementById("appreciationSection").style.display="block";
+
+}
+
+
+
+function showFinal(){
+
+    document.getElementById("finalSection").style.display="block";
+
+    emojiRain();
+
+}
+
+
+
+function emojiRain(){
+
+    let emojis=["😊","🐹","✨","😄","🌟","🥳","💛","🌸","⭐","🎉"];
+
+
+    for(let i=0;i<300;i++){
+
+        let emoji=document.createElement("div");
+
+        emoji.className="emoji";
+
+        emoji.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+        emoji.style.left=Math.random()*100+"vw";
+
+        emoji.style.animationDuration=(3+Math.random()*3)+"s";
+
+
+        document.body.appendChild(emoji);
+
+
+        setTimeout(function(){
+
+            emoji.remove();
+
+        },6000);
+
+    }
+
+}
+
+
+
+function restartPage(){
+
+    location.reload();
+
+}
+
+
+</script>
+
+
+</body>
+</html>
